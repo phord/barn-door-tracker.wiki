@@ -5,3 +5,8 @@ This project is a design for a simple but very accurate barn door tracker mount.
 * Turn the LCD and buttons into a proper user interface
 * Build a custom circuit board using motor drivers I happen to have around
 * [Possibly] Add a worm gear drive to reduce stepper motor vibrations
+
+It's going to be a challenge to aim the tracker in the daylight since there's no way to sight Polaris.  Something like this, maybe:
+http://www.instructables.com/id/Build-a-Motorized-Barn-Door-Tracker/step6/Using-and-setting-up/
+
+But also I should be able to use the sun to find the exact rotation and angle I need.  Some experimentation is needed here.
